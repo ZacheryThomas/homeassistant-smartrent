@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SmartRent einrichten",
+        "description": "Gib deine SmartRent-Zugangsdaten ein",
+        "data": {
+          "username": "E-Mail-Adresse",
+          "password": "Passwort",
+          "token": "2FA-Code (optional)"
+        }
+      },
+      "reauth": {
+        "title": "SmartRent einrichten",
+        "description": "Gib deine SmartRent-Zugangsdaten ein",
+        "data": {
+          "username": "E-Mail-Adresse",
+          "password": "Passwort",
+          "token": "2FA-Code (optional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Authentifizierung fehlgeschlagen",
+      "tfa_not_provided": "Der erforderliche Code für die Zwei-Faktor-Authentifizierung fehlt"
+    },
+    "abort": {
+      "already_configured": "Das Konto ist bereits eingerichtet",
+      "reauth_successful": "Erneute Anmeldung erfolgreich!"
+    }
+  }
+}
